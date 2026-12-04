@@ -1,3 +1,13 @@
 node_modules/
 .DS_Store
 *.log
+
+# Secrets & signing keys / OS junk
+.env
+.env.local
+.env.*.local
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
